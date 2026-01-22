@@ -15,7 +15,7 @@ navLinks[0].classList.add("text-blue-600")
 // With help of Ai
 
 let sections = document.querySelectorAll('section')
-console.log(sections);
+// console.log(sections);
 
 window.addEventListener('scroll', () => {
 
@@ -24,7 +24,7 @@ window.addEventListener('scroll', () => {
     sections.forEach(section => {
         // console.log(`${section.id} ${section.offsetTop}`);
 
-        if (section.offsetTop - window.scrollY <= 80) {
+        if (section.offsetTop - window.scrollY <= 200) {
             current = section.id
             // console.log('this ran ', current);
         }
